@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Sua Loja de Tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <h1>⚡ TechStore</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#carrinho">Carrinho</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" id="input-busca" placeholder="Pesquisar produto...">
+        </div>
+    </header>
+
+    <section class="banner">
+        <h2>Grandes Ofertas da Semana!</h2>
+        <p>Aproveite até 40% de desconto nos produtos em promoção.</p>
+    </section>
+
+    <main>
+        <section id="produtos">
+            <h2>Nossos Produtos</h2>
+
+            <!-- Botões de Filtro -->
+            <div class="filtros">
+                <button class="btn-filtro active" onclick="filtrarCategoria('todos')">Todos</button>
+                <button class="btn-filtro" onclick="filtrarCategoria('smartphones')">Smartphones</button>
+                <button class="btn-filtro" onclick="filtrarCategoria('perifericos')">Periféricos</button>
+                <button class="btn-filtro" onclick="filtrarCategoria('audio')">Áudio</button>
+            </div>
+
+            <!-- Grid de Produtos -->
+            <div id="grid-produtos" class="grid-produtos"></div>
+        </section>
+
+        <aside id="carrinho" class="carrinho-container">
+            <h2>🧾 Seu Carrinho</h2>
+            <div id="itens-carrinho">
+                <p>O carrinho está vazio.</p>
+            </div>
+            <div class="total-carrinho">
+                <h3>Total: R$ <span id="valor-total">0,00</span></h3>
+            </div>
+
+            <!-- Formulário de Cadastro/Compra -->
+            <form id="form-checkout">
+                <h3>Dados para Entrega</h3>
+                <input type="text" placeholder="Nome Completo" required>
+                <input type="email" placeholder="E-mail" required>
+                <input type="text" placeholder="Endereço de Entrega" required>
+                <button type="submit" class="btn-finalizar">Finalizar Compra</button>
+            </form>
+        </aside>
+    </main>
+
+    <footer id="contato">
+        <section class="contato-info">
+            <h3>📞 Fale Conosco</h3>
+            <p>E-mail: contato@techstore.com</p>
+            <p>Telefone: (11) 99999-8888</p>
+            <p>Endereço: Av. Paulista, 1000 - São Paulo, SP</p>
+        </section>
+        <p class="copyright">&copy; 2026 TechStore. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
